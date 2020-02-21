@@ -1,4 +1,37 @@
 Welcome to the Trivia-Application-CEN4010 wiki!
-Ali Khan
+
 
 Topics -
+Data Structures:(Ali Khan)
+1.) Which of the following is a drawback of using a linked-list?
+   A.) Random access is not allowed.
+   B.) Extra memory space is required for a pointer for each element in list.
+   C.) No locality of reference.
+   D.) All of the above are drawbacks. 
+(source- https://www.geeksforgeeks.org/linked-list-set-1-introduction/)
+
+2.) Which of the following is not an operation when working with stacks?
+   A.) Pop
+   B.) Pull
+   C.) Push
+   D.) isEmpty
+(source- https://www.geeksforgeeks.org/stack-data-structure-introduction-program/)
+
+3.) True or False: A queue follows the first in first out(FIFO) paradigm.
+    A.) True
+    B.) False
+(source- https://www.geeksforgeeks.org/queue-data-structure/)
+
+4.) Which of the following is the correct binary tree traversal for the type Preorder?
+    A.) Left-Root-Right
+    B.) Right-Root-Left
+    C.) Root-Left-Right
+    D.) Left-Right-Root
+(source- https://www.geeksforgeeks.org/tree-traversals-inorder-preorder-and-postorder/)
+
+5.) True or False: An array can store many items of different types.
+    A.) True
+    B.) False
+(source- https://www.geeksforgeeks.org/introduction-to-arrays/)
+
+
