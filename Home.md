@@ -39,10 +39,10 @@ Data Structures:(Ali Khan)
 
 Types of Methods 
 1) Which of these is NOT a phase in the scrum methodology.
-A)Initial phase
-B)Sprint cycles
-C)project closure
-D)ANSWER Operation and maintenance
+  A.)Initial phase
+  B.)Sprint cycles
+  C.)project closure
+  D.)ANSWER Operation and maintenance
 source powerpoint ch3
 
 
