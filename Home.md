@@ -7,31 +7,31 @@ Data Structures:(Ali Khan)
    A.) Random access is not allowed.
    B.) Extra memory space is required for a pointer for each element in list.
    C.) No locality of reference.
-   D.) All of the above are drawbacks. 
+   D.) All of the above are drawbacks. (ANSWER)
 (source- https://www.geeksforgeeks.org/linked-list-set-1-introduction/)
 
 2.) Which of the following is not an operation when working with stacks?
    A.) Pop
-   B.) Pull
+   B.) Pull (ANSWER)
    C.) Push
    D.) isEmpty
 (source- https://www.geeksforgeeks.org/stack-data-structure-introduction-program/)
 
 3.) True or False: A queue follows the first in first out(FIFO) paradigm.
-    A.) True
+    A.) True (ANSWER)
     B.) False
 (source- https://www.geeksforgeeks.org/queue-data-structure/)
 
 4.) Which of the following is the correct binary tree traversal for the type Preorder?
     A.) Left-Root-Right
     B.) Right-Root-Left
-    C.) Root-Left-Right
+    C.) Root-Left-Right (ANSWER)
     D.) Left-Right-Root
 (source- https://www.geeksforgeeks.org/tree-traversals-inorder-preorder-and-postorder/)
 
 5.) True or False: An array can store many items of different types.
     A.) True
-    B.) False
+    B.) False (ANSWER)
 (source- https://www.geeksforgeeks.org/introduction-to-arrays/)
 
 
@@ -83,3 +83,39 @@ answer missing second "<"
 A)Answer </h1>
 B)</div>
 C) <h1>
+
+3.) In the following python code, what is missing?
+sum = 0
+for i range(10)
+   sum = sum + 1
+   print(sum)
+
+A.) in (ANSWER)
+B.) semicolon
+C.) return
+D.) Above code is syntactically correct.
+
+4.) In the follow java code, what is the error?
+public static void main(){
+  System.println("Coding is fun!");
+}
+A.) Arguments for main function.
+B.) System should be lower case.
+C.) .out (ANSWER)
+D.) All of the above.
+
+5.) In the following python code, what is the first function called?
+class Person:
+   def __init__(self, name):
+     self.name = name
+
+   def speak(self):
+     print(f"Hi, I am {self.name}")
+
+chris = Person("Chris")
+chris.speak
+
+A.) Destructor
+B.) Constructor (ANSWER)
+C.) Object
+D.) Tuple
