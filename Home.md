@@ -80,9 +80,6 @@ answer missing second "<"
 
 2)what end tag should be inserted in this html code.
 <h1> Software engineering facts <?>
-
 A)Answer </h1>
 B)</div>
 C) <h1>
-
-3)
