@@ -35,3 +35,54 @@ Data Structures:(Ali Khan)
 (source- https://www.geeksforgeeks.org/introduction-to-arrays/)
 
 
+
+
+Types of Methods 
+1) Which of these is NOT a phase in the scrum methodology.
+A)Initial phase
+B)Sprint cycles
+C)project closure
+D)ANSWER Operation and maintenance
+source powerpoint ch3
+
+
+2) which of these is a disadvantage of the waterfall model.
+A)Unorganized
+B)No maintenance 
+C)ANSWER difficulty accommodating change
+D)No unit testing
+source powerpoint ch2
+
+3) What is the Plan-driven process?
+A)ANSWER all of the process activities are planned in advance and progress is measured against this plan.
+B)planning is incremental and it is easier to change
+source powerpoint ch3
+
+4)Which of these is a disadvantage of test-first development
+A)Programmers usually prefer programming to testing
+B)Some tests can be very difficult to write incrementally
+C)It difficult to judge the completeness of a set of tests
+D)ANSWER all of the above 
+source powerpoint ch3
+
+5)Which of these is NOT a key characteristic of agile development?
+A)Frequent code delivery 
+B)ANSWER Writing tests before code
+C)Minimal documentation
+D)Extensive tool support
+source powerpoint ch3
+
+Syntax questions
+1)what is wrong about this line of code in C++
+std::cout<"Hello world";
+
+answer missing second "<"
+
+2)what end tag should be inserted in this html code.
+<h1> Software engineering facts <?>
+
+A)Answer </h1>
+B)</div>
+C) <h1>
+
+3)
