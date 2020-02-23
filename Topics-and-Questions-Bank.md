@@ -1,8 +1,8 @@
-Welcome to the Trivia-Application-CEN4010 wiki!
+# Welcome to the Trivia-Application-CEN4010 wiki!
 
 
-Topics -
-Data Structures:(Ali Khan)
+## Topics -
+# Data Structures: (Ali Khan)
 1.) Which of the following is a drawback of using a linked-list?
    A.) Random access is not allowed.
    B.) Extra memory space is required for a pointer for each element in list.
