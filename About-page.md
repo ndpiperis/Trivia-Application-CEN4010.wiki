@@ -6,3 +6,6 @@
 * -Diagrams/photos of explaining our work should be great for an about page.
 * -Same footer and other misc links.
 * -Message displaying Cookie usage **(Optional)**.
+* -Feel free to add suggestions to be made to the about page below.
+
+***
