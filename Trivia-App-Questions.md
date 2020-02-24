@@ -51,13 +51,12 @@
 	B. C++
 	C. Assembly
 	D. Python
-3. <body>
-      <h1>Heading for the content below</h1>
-      <p>Lots of text<p>
-   </body>
+3. NUM1    DB 32
+   NUM2    DB 8
+   RESULT  DB ?
 	A. SQL
-	B. HTML (Correct)
-	C. Assembly
+	B. HTML
+	C. Assembly (Correct)
 	D. C
 4. char word [30], temp[30];
    cout << “Enter the string”;
