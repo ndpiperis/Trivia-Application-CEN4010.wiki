@@ -119,3 +119,40 @@ A.) Destructor
 B.) Constructor (ANSWER)
 C.) Object
 D.) Tuple
+
+*Algorithms*
+
+1.) True or False: An O(n) runtime is better than an O(1) runtime.
+
+A.) True
+B.) False (ANSWER)
+(source: https://www.geeksforgeeks.org/analysis-algorithms-big-o-analysis/)
+
+2.) Which type of sort repeatedly swaps  the adjacent elements when they are in the wrong order?
+
+A.) Bubble sort (ANSWER)
+B.) Quick sort
+C.) Tree sort
+D.) Merge sort
+(source: https://www.geeksforgeeks.org/bubble-sort/)
+
+3.) Which of the following algorithms uses a "divide and conquer" strategy?
+
+A.) Merge sort
+B.) Quick sort
+C.) Both A and B (ANSWER)
+D.) None of the above
+(source: https://www.geeksforgeeks.org/merge-sort/)
+
+4.) True or False: Breadth first search utilizes a queue data structure and a depth first search utilizes a stack data structure.
+A.) True (ANSWER)
+B.) False
+(source: https://www.geeksforgeeks.org/difference-between-bfs-and-dfs/)
+
+5.) What is the process of a function calling itself directly or indirectly called?
+A.) Mapping
+B.) Recursion (ANSWER)
+C.) Partitioning
+D.) All of the above
+(source: https://www.geeksforgeeks.org/recursion/)
+
