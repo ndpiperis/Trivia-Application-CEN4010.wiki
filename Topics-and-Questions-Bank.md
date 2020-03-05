@@ -162,3 +162,17 @@ C.) Partitioning
 D.) All of the above
 (source: https://www.geeksforgeeks.org/recursion/)
 
+**Logic Design**
+
+1.) True or False: An AND gate produces an output of 1 if ONLY one input is 1.
+A.) True
+B.) False (ANSWER)
+(source: https://www.geeksforgeeks.org/introduction-of-logic-gates/)
+
+2.) Which of the following is an example of De Morgan's law?
+A.) X + 0 = X
+B.) X + X = X
+C.) X + X' = 1
+D.) (XY)' = X' + Y' (ANSWER)
+(source: https://www.geeksforgeeks.org/properties-of-boolean-algebra/)
+
