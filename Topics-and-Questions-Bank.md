@@ -72,10 +72,37 @@ C)Minimal documentation
 D)Extensive tool support
 source powerpoint ch3
 
-1)A system requirement is Statements in natural language plus diagrams of the services the system provides and its operational constraints.
+6)A system requirement is Statements in natural language plus diagrams of the services the system provides and its operational constraints.
 A)True 
 B)False (answer)
 (PowerPoint ch4)
+
+7)Which of these are options are stakeholders in a Mentcare system?
+A)Patients 
+B)Doctors
+C)IT staff
+D)All of the above(ALL)
+(chapter 4 PowerPoint)
+
+8)Which of these is NOT a requirements stage?
+A) Requirements discovery 
+B) Requirements classification and organization
+C)Requirements error checking (answer)
+D) Requirements specification
+(Chapter 4 PowerPoint)
+
+9) In a model-driven engineering process, it is possible to generate a complete or partial system implementation from the system model.
+A)True
+B)False
+Chapter 4 PowerPoint)
+
+10)Which of these are a characteristic of sequence diagrams?
+A) It shows the sequence of interactions that take place during a particular use case or use case instance.
+B) The objects and actors involved are listed along the top of the diagram
+C) interactions between objects are indicated by annotated arrows.
+D) All of the above (answer)
+(Chapter 4 PowerPoint)
+
 
 
 Syntax questions
