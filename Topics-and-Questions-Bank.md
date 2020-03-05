@@ -72,6 +72,12 @@ C)Minimal documentation
 D)Extensive tool support
 source powerpoint ch3
 
+1)A system requirement is Statements in natural language plus diagrams of the services the system provides and its operational constraints.
+A)True 
+B)False (answer)
+(PowerPoint ch4)
+
+
 Syntax questions
 1)what is wrong about this line of code in C++
 std::cout<"Hello world";
