@@ -35,3 +35,50 @@ _Main Question: What programming language is this in?_
 Answers to choose from:
 A.	C#
 B.	Visual Basic
+
+
+
+1.) Which type of sort repeatedly swaps the adjacent elements when they are in the wrong order?
+A.) Bubble sort (ANSWER) 
+B.) Quick sort 
+C.) Tree sort 
+D.) Merge sort 
+
+Review 
+Check https://www.geeksforgeeks.org/bubble-sort/
+
+
+ There are 4 main types of sorting algorithms 
+Bubble sort- (picture)
+Quick sort- (picture)
+Tree sort- (pic)
+Merge sort-(pic)
+An example of a merge sort is ______-
+
+Review question 
+Which algorthem first creates a binary search tree from the elements of the input list or array and then performs an in-order traversal?
+A)Tree sort( answer)
+B)quicksort
+
+
+2)Which developmental process involves planning incrementally and is easier to change the process if the customer needs to adjust their requirement?
+A)Plan driven process 
+B)Agile Process (answer)
+C) Incremental development 
+D)Extreme programming 
+
+REVIEW 
+The agile process is a great method for small to medium sized groups. The benefits of the agile process are 
+
+The plan driven process can be seen through this example 
+
+The Incremental development can be seen through this example 
+
+Also in incremental development specification, validation and development are interleaved. 
+
+Extreme programming can be seen through this example 
+
+Which developmental process involves planning in advance and progress is measured against this plan?
+A)	Plan driven process(answer)
+B)	Extreme programming 
+
