@@ -14,7 +14,7 @@ True or False: A bitwise operator considers any non zero operand as 1.
 A.) True
 B.) False (Answer)
 
-_Main Question: What programming language is this in?_
+Main Question: What programming language is this in?
 **Console.WriteLine(“Hello World!”)**
 Answers to choose from:
 A.	C#
