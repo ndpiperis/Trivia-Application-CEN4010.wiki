@@ -15,13 +15,13 @@ A.) True
 B.) False (Answer)
 
 Main Question: What programming language is this in?
-Console.WriteLine(“Hello World!”)
+**Console.WriteLine(“Hello World!”)**
 Answers to choose from:
 A.	C#
 B.	C++
 C.	Visual Basic
 D.	Python
-----------------------------------------------------------------------------------------------------
+
 Review: 
 **Explanation**: Even though C# and Visual Basic share some similar functions, one main difference is that Visual Basic doesn’t use semicolons – like Python. 
 
