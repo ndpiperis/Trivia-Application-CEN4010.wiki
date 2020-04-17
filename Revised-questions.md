@@ -14,7 +14,7 @@ True or False: A bitwise operator considers any non zero operand as 1.
 A.) True
 B.) False (Answer)
 
-Main Question: What programming language is this in?
+2. Main Question: What programming language is this in?
 **Console.WriteLine(“Hello World!”)**
 Answers to choose from:
 A.	C#
@@ -38,7 +38,7 @@ A.	C#
 B.	Visual Basic
 
 
-Main Question: What is the time complexity of the following code?
+3. Main Question: What is the time complexity of the following code?
 for (int i = 0; i < K; i++)
 {
     for (int j = K; j > i; j--)
@@ -51,7 +51,7 @@ A.	O(K)
 B.	O(K^2)
 C.	O(2K)
 D.	O(log(K))
-----------------------------------------------------------------------------------------------------
+
 Review: 
 **Explanation**:
 for (int i = 0; i < X; i++)
@@ -84,7 +84,7 @@ Main Question: What is the time complexity of the following code?
 A.	O(K^2)
 B.	O(K + K)
 
-1.) Which type of sort repeatedly swaps the adjacent elements when they are in the wrong order?
+4. Which type of sort repeatedly swaps the adjacent elements when they are in the wrong order?
 A.) Bubble sort (ANSWER) 
 B.) Quick sort 
 C.) Tree sort 
@@ -107,7 +107,7 @@ A)Tree sort( answer)
 B)quicksort
 
 
-2)Which developmental process involves planning incrementally and is easier to change the process if the customer needs to adjust their requirement?
+5. Which developmental process involves planning incrementally and is easier to change the process if the customer needs to adjust their requirement?
 A)Plan driven process 
 B)Agile Process (answer)
 C) Incremental development 
