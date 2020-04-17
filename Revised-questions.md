@@ -24,6 +24,7 @@ D.	Python
 ----------------------------------------------------------------------------------------------------
 Review: 
 **Explanation**: Even though C# and Visual Basic share some similar functions, one main difference is that Visual Basic doesn’t use semicolons – like Python. 
+
 _Makeup Question: What programming language is this in?_
 **cout << “Hello World!”;**
 Answers to choose from:
@@ -37,6 +38,51 @@ A.	C#
 B.	Visual Basic
 
 
+Main Question: What is the time complexity of the following code?
+for (int i = 0; i < K; i++)
+{
+    for (int j = K; j > i; j--)
+    {
+       //code
+    }
+}
+Answers to choose from:
+A.	O(K)
+B.	O(K^2)
+C.	O(2K)
+D.	O(log(K))
+----------------------------------------------------------------------------------------------------
+Review: 
+**Explanation**:
+for (int i = 0; i < X; i++)
+{
+    //code
+}
+The time complexity of this code is O(X).
+
+_Makeup Question: What is the time complexity of the following code?_
+**for (int i = 0; i < X; i++)
+{
+    //code
+}
+for (int j = 0; j < Y; j++)
+{
+    //code
+}**
+Answers to choose from:
+A.	O(X)
+B.	O(X + Y)
+
+Main Question: What is the time complexity of the following code?
+**for (int i = 0; i < K; i++)
+{
+    for (int j = K; j > i; j--)
+    {
+       //code
+    }
+}**
+A.	O(K^2)
+B.	O(K + K)
 
 1.) Which type of sort repeatedly swaps the adjacent elements when they are in the wrong order?
 A.) Bubble sort (ANSWER) 
