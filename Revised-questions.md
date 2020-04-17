@@ -15,7 +15,7 @@ A.) True
 B.) False (Answer)
 
 Main Question: What programming language is this in?
-**Console.WriteLine(“Hello World!”)**
+Console.WriteLine(“Hello World!”)
 Answers to choose from:
 A.	C#
 B.	C++
