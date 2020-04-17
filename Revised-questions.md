@@ -22,7 +22,7 @@ B.	C++
 C.	Visual Basic
 D.	Python
 
-2.1 Review: 
+Review: 
 **Explanation**: Even though C# and Visual Basic share some similar functions, one main difference is that Visual Basic doesn’t use semicolons – like Python. 
 
 _Makeup Question: What programming language is this in?_
@@ -38,7 +38,7 @@ A.	C#
 B.	Visual Basic
 
 
-3. Main Question: What is the time complexity of the following code?
+3.) Main Question: What is the time complexity of the following code?
 for (int i = 0; i < K; i++)
 {
     for (int j = K; j > i; j--)
@@ -84,7 +84,7 @@ Main Question: What is the time complexity of the following code?
 A.	O(K^2)
 B.	O(K + K)
 
-4. Which type of sort repeatedly swaps the adjacent elements when they are in the wrong order?
+4.) Which type of sort repeatedly swaps the adjacent elements when they are in the wrong order?
 A.) Bubble sort (ANSWER) 
 B.) Quick sort 
 C.) Tree sort 
@@ -107,7 +107,7 @@ A)Tree sort( answer)
 B)quicksort
 
 
-5. Which developmental process involves planning incrementally and is easier to change the process if the customer needs to adjust their requirement?
+5.) Which developmental process involves planning incrementally and is easier to change the process if the customer needs to adjust their requirement?
 A)Plan driven process 
 B)Agile Process (answer)
 C) Incremental development 
