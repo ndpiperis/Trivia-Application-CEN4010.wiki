@@ -22,7 +22,7 @@ B.	C++
 C.	Visual Basic
 D.	Python
 
-2.1)Review: 
+2.1 Review: 
 **Explanation**: Even though C# and Visual Basic share some similar functions, one main difference is that Visual Basic doesn’t use semicolons – like Python. 
 
 _Makeup Question: What programming language is this in?_
